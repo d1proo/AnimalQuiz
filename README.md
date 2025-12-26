@@ -47,8 +47,6 @@ AnimalQuiz/
 - Хранение вопроса и правильного ответа
 
 
-- Поддержка Identifiable для SwiftUI
-
 
 ### ViewModel (QuizViewModel)
 
